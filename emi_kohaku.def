@@ -1,0 +1,34 @@
+; Emi_K — MUGEN 1.0 definition (Kohaku). See README.md and docs/ for notes.
+[Info]
+name="Emi_K"
+displayname="Emi"
+versiondate=
+mugenversion=1.0
+author="Kohaku"
+pal.defaults=1
+LocalCoord=320,240
+[Files]
+sprite=Emi_K.sff
+sound=Emi_K.snd
+anim=Emi_K.air
+cmd=Emi_K.cmd
+cns=Emi_K.cns
+st=Emi_K.cns
+stcommon=Emi_K_common.cns
+st1=super_bg.cns
+[Arcade]
+intro.storyboard=
+ending.storyboard=
+[Palette Keymap]
+a=1
+b=2
+c=3
+x=4
+y=5
+z=6
+a2=7
+b2=8
+c2=9
+x2=10
+y2=11
+z2=12
